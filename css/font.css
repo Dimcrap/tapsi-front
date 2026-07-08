@@ -1,0 +1,12 @@
+
+@font-face {
+    font-family:"DiodrumArabic" ;
+    src: url("assets/fonts/DiodrumArabic-Extralight.ttf") format("ttf");
+}
+@font-face{
+    font-family:"IranNastaliq";
+    font-weight: 400;
+    font-style: bold;
+    src: url(/assets/fonts/Pfont-Regular-hint_p30download.com.ttf) format('truetype'),
+    url(/assets/fonts/DiodrumArabic-Extralight.ttf) format('ttf');
+}
